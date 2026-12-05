@@ -20,6 +20,10 @@ You can access the link:setup-production.old.html#setup-prod-with-docker-old[old
 
 **Note** If you're updating from serving taiga6 in subdomain to subpath, check the specific instructions at the end of this tutorial.
 
+=== Weeny Cloud
+
+link:https://weeny.cloud/deploy/taiga[Deploy Taiga on Weeny Cloud] to create the Docker stack on a VM with a private HTTPS address. Open that address and sign in as `admin` using the generated password. The link:https://weeny.cloud/recipes/taiga[deployment guide] shows where to find the password, project database, and attachments.
+
 === Requirements
 
 Prior to start the installation, ensure you have installed:
